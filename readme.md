@@ -23,7 +23,7 @@ This project aims to analyze student study habits and AI usage patterns and pred
 
 ## 4. Dataset Information
 
-**Dataset Name:** `student_study_habits_ai_impact.csv`
+**Dataset Name:** `dataset_student_study_habits_marks_prediction.csv`
 
 The dataset contains information about students' study habits and AI usage.
 
@@ -145,4 +145,12 @@ Student-Study-Habits-ML-Project/
 │
 ├── student_ai_impact_analysis.ipynb
 ├── README.md
-└── dataset/
+└── dataset_student_study_habits_marks_prediction.csv
+
+## 👨‍💻 Author
+
+**Pruthviraj Kakuste**
+
+**linkedin:** https://www.linkedin.com/in/pruthviraj-kakuste-15799134b/
+
+Data Analytics | Python | SQL | Machine Learning | Power BI
