@@ -139,13 +139,15 @@ Tune model parameters.
 
 Explore additional features that may improve prediction accuracy.
 
-## 12. Project Files
+## 12. 📂 Project Structure
 
+```
 Student-Study-Habits-ML-Project/
 │
 ├── student_ai_impact_analysis.ipynb
 ├── README.md
 └── dataset_student_study_habits_marks_prediction.csv
+```
 
 ## 👨‍💻 Author
 
